@@ -158,10 +158,6 @@ Each segment is mapped to real-world actions:
 
 ### 🔹 Dashboard (Streamlit)
 
-## 📊 Dashboard Preview
-
-![Dashboard](images/dashboard_main.png)
-
 The project includes a **Power BI-style interactive dashboard** with:
 
 * KPI cards (Total customers, churn rate, etc.)
@@ -171,6 +167,10 @@ The project includes a **Power BI-style interactive dashboard** with:
 * Real-time churn prediction panel
 
 This simulates a **real business intelligence dashboard used by analysts and stakeholders**.
+
+## 📊 Dashboard Preview
+
+![Dashboard](images/dashboard_main.png)
 
 ---
 
