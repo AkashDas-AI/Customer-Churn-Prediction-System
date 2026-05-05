@@ -1,0 +1,236 @@
+2026-05-02 23:45:59,775 - src.data_loader - INFO - Loading data from data/raw/churn_raw.csv
+2026-05-02 23:45:59,775 - __main__ - WARNING - Dataset not found. Generating synthetic dataset...
+2026-05-02 23:45:59,775 - src.data_loader - INFO - Generating synthetic dataset with 100000 samples
+2026-05-02 23:45:59,859 - src.data_loader - INFO - Synthetic dataset generated successfully
+2026-05-02 23:46:00,126 - src.data_loader - INFO - Dataset saved to data/raw/churn_raw.csv
+2026-05-02 23:46:00,126 - src.preprocess - INFO - Starting preprocessing pipeline
+2026-05-02 23:46:00,150 - src.preprocess - INFO - Cleaning data types
+2026-05-02 23:46:00,154 - src.preprocess - INFO - Handling missing values
+2026-05-02 23:46:00,165 - src.preprocess - INFO - Checking for duplicates
+2026-05-02 23:46:00,181 - src.preprocess - INFO - Preprocessing completed successfully
+2026-05-02 23:46:00,184 - src.feature_engineering - INFO - Starting feature engineering
+2026-05-02 23:46:00,192 - src.feature_engineering - INFO - Creating engagement features
+2026-05-02 23:46:00,195 - src.feature_engineering - INFO - Creating financial features
+2026-05-02 23:46:00,199 - src.feature_engineering - INFO - Creating support features
+2026-05-02 23:46:00,200 - src.feature_engineering - INFO - Creating behavioral flags
+2026-05-02 23:46:00,213 - src.feature_engineering - INFO - Feature engineering completed
+2026-05-02 23:46:00,216 - src.train - INFO - Starting model training
+2026-05-02 23:46:00,233 - src.preprocess - INFO - Extracting feature column types
+2026-05-02 23:46:00,276 - src.train - INFO - Train shape: (80000, 18), Test shape: (20000, 18)
+2026-05-02 23:46:00,277 - src.train - INFO - Selecting model: random_forest
+2026-05-02 23:46:00,277 - src.pipeline - INFO - Building full ML pipeline
+2026-05-02 23:46:00,278 - src.pipeline - INFO - Building preprocessing transformer
+2026-05-02 23:46:00,278 - src.train - INFO - Fitting model pipeline
+2026-05-02 23:46:09,727 - src.train - INFO - Model training completed
+2026-05-02 23:46:09,738 - src.evaluate - INFO - Starting model evaluation
+2026-05-02 23:46:10,337 - src.evaluate - INFO - Computing evaluation metrics
+2026-05-02 23:46:10,362 - src.evaluate - INFO - Generating confusion matrix
+2026-05-02 23:46:10,745 - src.evaluate - INFO - Confusion matrix saved at outputs\plots\confusion_matrix.png
+2026-05-02 23:46:10,745 - src.evaluate - INFO - Generating ROC curve
+2026-05-02 23:46:10,883 - src.evaluate - INFO - ROC curve saved at outputs\plots\roc_curve.png
+2026-05-02 23:46:10,883 - src.evaluate - INFO - Evaluation completed
+2026-05-02 23:46:10,884 - src.save_model - INFO - Saving metrics to models/metrics.json
+2026-05-02 23:46:10,886 - src.save_model - INFO - Metrics saved successfully
+2026-05-02 23:46:10,886 - src.save_model - INFO - Saving model to models/churn_model.pkl
+2026-05-02 23:46:10,943 - src.save_model - INFO - Model saved successfully
+2026-05-02 23:46:10,952 - src.predict - INFO - Running full prediction pipeline
+2026-05-02 23:46:10,963 - src.predict - INFO - Generating prediction probabilities
+2026-05-02 23:46:12,436 - src.predict - INFO - Prediction pipeline completed
+2026-05-02 23:46:12,436 - src.segment - INFO - Running full segmentation pipeline
+2026-05-02 23:46:12,437 - src.segment - INFO - Starting customer segmentation
+2026-05-02 23:46:12,462 - src.segment - INFO - Customer segmentation completed
+2026-05-02 23:46:12,463 - src.segment - INFO - Assigning retention actions
+2026-05-02 23:46:12,498 - src.segment - INFO - Retention actions assigned
+2026-05-02 23:46:12,503 - src.segment - INFO - Segmentation pipeline completed
+2026-05-02 23:52:49,151 - __main__ - INFO - 🚀 Starting Customer Churn Pipeline
+2026-05-02 23:52:49,153 - src.data_loader - INFO - Loading data from data/raw/churn_raw.csv
+2026-05-02 23:52:49,277 - src.data_loader - INFO - Dataset loaded successfully with shape: (100000, 11)
+2026-05-02 23:52:49,277 - src.preprocess - INFO - Starting preprocessing pipeline
+2026-05-02 23:52:49,283 - src.preprocess - INFO - Cleaning data types
+2026-05-02 23:52:49,285 - src.preprocess - INFO - Handling missing values
+2026-05-02 23:52:49,296 - src.preprocess - INFO - Checking for duplicates
+2026-05-02 23:52:49,313 - src.preprocess - INFO - Preprocessing completed successfully
+2026-05-02 23:52:49,314 - src.feature_engineering - INFO - Starting feature engineering
+2026-05-02 23:52:49,317 - src.feature_engineering - INFO - Creating engagement features
+2026-05-02 23:52:49,322 - src.feature_engineering - INFO - Creating financial features
+2026-05-02 23:52:49,328 - src.feature_engineering - INFO - Creating support features
+2026-05-02 23:52:49,329 - src.feature_engineering - INFO - Creating behavioral flags
+2026-05-02 23:52:49,343 - src.feature_engineering - INFO - Feature engineering completed
+2026-05-02 23:52:49,344 - src.train - INFO - Starting model training
+2026-05-02 23:52:49,362 - src.preprocess - INFO - Extracting feature column types
+2026-05-02 23:52:49,400 - src.train - INFO - Train shape: (80000, 18), Test shape: (20000, 18)
+2026-05-02 23:52:49,400 - src.train - INFO - Selecting model: random_forest
+2026-05-02 23:52:49,401 - src.pipeline - INFO - Building full ML pipeline
+2026-05-02 23:52:49,401 - src.pipeline - INFO - Building preprocessing transformer
+2026-05-02 23:52:49,402 - src.train - INFO - Fitting model pipeline
+2026-05-02 23:52:59,033 - src.train - INFO - Model training completed
+2026-05-02 23:52:59,036 - src.evaluate - INFO - Starting model evaluation
+2026-05-02 23:52:59,599 - src.evaluate - INFO - Computing evaluation metrics
+2026-05-02 23:52:59,630 - src.evaluate - INFO - Generating confusion matrix
+2026-05-02 23:52:59,943 - src.evaluate - INFO - Confusion matrix saved at outputs\plots\confusion_matrix.png
+2026-05-02 23:52:59,944 - src.evaluate - INFO - Generating ROC curve
+2026-05-02 23:53:00,087 - src.evaluate - INFO - ROC curve saved at outputs\plots\roc_curve.png
+2026-05-02 23:53:00,088 - src.evaluate - INFO - Evaluation completed
+2026-05-02 23:53:00,088 - src.save_model - INFO - Saving metrics to models/metrics.json
+2026-05-02 23:53:00,088 - src.save_model - INFO - Metrics saved successfully
+2026-05-02 23:53:00,089 - src.save_model - INFO - Saving model to models/churn_model.pkl
+2026-05-02 23:53:00,145 - src.save_model - INFO - Model saved successfully
+2026-05-02 23:53:00,152 - src.predict - INFO - Running full prediction pipeline
+2026-05-02 23:53:00,164 - src.predict - INFO - Generating prediction probabilities
+2026-05-02 23:53:01,642 - src.predict - INFO - Prediction pipeline completed
+2026-05-02 23:53:01,643 - src.segment - INFO - Running full segmentation pipeline
+2026-05-02 23:53:01,643 - src.segment - INFO - Starting customer segmentation
+2026-05-02 23:53:01,669 - src.segment - INFO - Customer segmentation completed
+2026-05-02 23:53:01,670 - src.segment - INFO - Assigning retention actions
+2026-05-02 23:53:01,695 - src.segment - INFO - Retention actions assigned
+2026-05-02 23:53:01,699 - src.segment - INFO - Segmentation pipeline completed
+2026-05-02 23:53:02,432 - __main__ - INFO - ✅ Pipeline completed successfully
+2026-05-02 23:53:02,435 - __main__ - INFO - 📊 Metrics: {'accuracy': 0.6672, 'precision': 0.5390739236393176, 'recall': 0.8710947755316356, 'f1_score': 0.6659975913287837, 'roc_auc': 0.7847470565827419}
+2026-05-02 23:53:02,436 - __main__ - INFO - 📁 Predictions saved at: outputs/reports/churn_predictions.csv
+2026-05-02 23:54:46,516 - __main__ - INFO - 🚀 Starting Customer Churn Pipeline
+2026-05-02 23:54:46,517 - src.data_loader - INFO - Loading data from data/raw/churn_raw.csv
+2026-05-02 23:54:46,607 - src.data_loader - INFO - Dataset loaded successfully with shape: (100000, 11)
+2026-05-02 23:54:46,607 - src.preprocess - INFO - Starting preprocessing pipeline
+2026-05-02 23:54:46,612 - src.preprocess - INFO - Cleaning data types
+2026-05-02 23:54:46,614 - src.preprocess - INFO - Handling missing values
+2026-05-02 23:54:46,627 - src.preprocess - INFO - Checking for duplicates
+2026-05-02 23:54:46,637 - src.preprocess - INFO - Preprocessing completed successfully
+2026-05-02 23:54:46,638 - src.feature_engineering - INFO - Starting feature engineering
+2026-05-02 23:54:46,642 - src.feature_engineering - INFO - Creating engagement features
+2026-05-02 23:54:46,644 - src.feature_engineering - INFO - Creating financial features
+2026-05-02 23:54:46,649 - src.feature_engineering - INFO - Creating support features
+2026-05-02 23:54:46,650 - src.feature_engineering - INFO - Creating behavioral flags
+2026-05-02 23:54:46,662 - src.feature_engineering - INFO - Feature engineering completed
+2026-05-02 23:54:46,664 - src.train - INFO - Starting model training
+2026-05-02 23:54:46,673 - src.preprocess - INFO - Extracting feature column types
+2026-05-02 23:54:46,710 - src.train - INFO - Train shape: (80000, 18), Test shape: (20000, 18)
+2026-05-02 23:54:46,711 - src.train - INFO - Selecting model: random_forest
+2026-05-02 23:54:46,711 - src.pipeline - INFO - Building full ML pipeline
+2026-05-02 23:54:46,711 - src.pipeline - INFO - Building preprocessing transformer
+2026-05-02 23:54:46,712 - src.train - INFO - Fitting model pipeline
+2026-05-02 23:54:56,937 - src.train - INFO - Model training completed
+2026-05-02 23:54:56,942 - src.evaluate - INFO - Starting model evaluation
+2026-05-02 23:54:57,522 - src.evaluate - INFO - Computing evaluation metrics
+2026-05-02 23:54:57,547 - src.evaluate - INFO - Generating confusion matrix
+2026-05-02 23:54:57,780 - src.evaluate - INFO - Confusion matrix saved at outputs\plots\confusion_matrix.png
+2026-05-02 23:54:57,781 - src.evaluate - INFO - Generating ROC curve
+2026-05-02 23:54:57,921 - src.evaluate - INFO - ROC curve saved at outputs\plots\roc_curve.png
+2026-05-02 23:54:57,921 - src.evaluate - INFO - Evaluation completed
+2026-05-02 23:54:57,921 - src.save_model - INFO - Saving metrics to models/metrics.json
+2026-05-02 23:54:57,922 - src.save_model - INFO - Metrics saved successfully
+2026-05-02 23:54:57,922 - src.save_model - INFO - Saving model to models/churn_model.pkl
+2026-05-02 23:54:57,989 - src.save_model - INFO - Model saved successfully
+2026-05-02 23:54:57,996 - src.predict - INFO - Running full prediction pipeline
+2026-05-02 23:54:58,007 - src.predict - INFO - Generating prediction probabilities
+2026-05-02 23:54:59,523 - src.predict - INFO - Prediction pipeline completed
+2026-05-02 23:54:59,523 - src.segment - INFO - Running full segmentation pipeline
+2026-05-02 23:54:59,523 - src.segment - INFO - Starting customer segmentation
+2026-05-02 23:54:59,548 - src.segment - INFO - Customer segmentation completed
+2026-05-02 23:54:59,549 - src.segment - INFO - Assigning retention actions
+2026-05-02 23:54:59,569 - src.segment - INFO - Retention actions assigned
+2026-05-02 23:54:59,572 - src.segment - INFO - Segmentation pipeline completed
+2026-05-02 23:55:00,352 - __main__ - INFO - ✅ Pipeline completed successfully
+2026-05-02 23:55:00,352 - __main__ - INFO - 📊 Metrics: {'accuracy': 0.6687, 'precision': 0.5404106240834284, 'recall': 0.8707009713835653, 'f1_score': 0.6669012668409411, 'roc_auc': 0.7857923666834185}
+2026-05-02 23:55:00,353 - __main__ - INFO - 📁 Predictions saved at: outputs/reports/churn_predictions.csv
+2026-05-03 00:01:56,557 - __main__ - INFO - 🚀 Starting Customer Churn Pipeline
+2026-05-03 00:01:56,559 - src.data_loader - INFO - Loading data from data/raw/churn_raw.csv
+2026-05-03 00:01:56,661 - src.data_loader - INFO - Dataset loaded successfully with shape: (100000, 11)
+2026-05-03 00:01:56,662 - src.preprocess - INFO - Starting preprocessing pipeline
+2026-05-03 00:01:56,666 - src.preprocess - INFO - Cleaning data types
+2026-05-03 00:01:56,669 - src.preprocess - INFO - Handling missing values
+2026-05-03 00:01:56,680 - src.preprocess - INFO - Checking for duplicates
+2026-05-03 00:01:56,691 - src.preprocess - INFO - Preprocessing completed successfully
+2026-05-03 00:01:56,951 - __main__ - INFO - Cleaned data saved at: data/processed/churn_clean.csv
+2026-05-03 00:01:56,951 - src.feature_engineering - INFO - Starting feature engineering
+2026-05-03 00:01:56,955 - src.feature_engineering - INFO - Creating engagement features
+2026-05-03 00:01:56,960 - src.feature_engineering - INFO - Creating financial features
+2026-05-03 00:01:56,964 - src.feature_engineering - INFO - Creating support features
+2026-05-03 00:01:56,966 - src.feature_engineering - INFO - Creating behavioral flags
+2026-05-03 00:01:56,978 - src.feature_engineering - INFO - Feature engineering completed
+2026-05-03 00:01:57,534 - __main__ - INFO - Feature dataset saved at: data/processed/churn_features.csv
+2026-05-03 00:01:57,535 - src.train - INFO - Starting model training
+2026-05-03 00:01:57,553 - src.preprocess - INFO - Extracting feature column types
+2026-05-03 00:01:57,590 - src.train - INFO - Train shape: (80000, 18), Test shape: (20000, 18)
+2026-05-03 00:01:57,591 - src.train - INFO - Selecting model: random_forest
+2026-05-03 00:01:57,591 - src.pipeline - INFO - Building full ML pipeline
+2026-05-03 00:01:57,591 - src.pipeline - INFO - Building preprocessing transformer
+2026-05-03 00:01:57,592 - src.train - INFO - Fitting model pipeline
+2026-05-03 00:02:07,178 - src.train - INFO - Model training completed
+2026-05-03 00:02:07,183 - src.evaluate - INFO - Starting model evaluation
+2026-05-03 00:02:07,744 - src.evaluate - INFO - Computing evaluation metrics
+2026-05-03 00:02:07,769 - src.evaluate - INFO - Generating confusion matrix
+2026-05-03 00:02:08,091 - src.evaluate - INFO - Confusion matrix saved at outputs\plots\confusion_matrix.png
+2026-05-03 00:02:08,092 - src.evaluate - INFO - Generating ROC curve
+2026-05-03 00:02:08,230 - src.evaluate - INFO - ROC curve saved at outputs\plots\roc_curve.png
+2026-05-03 00:02:08,230 - src.evaluate - INFO - Evaluation completed
+2026-05-03 00:02:08,230 - src.save_model - INFO - Saving metrics to models/metrics.json
+2026-05-03 00:02:08,231 - src.save_model - INFO - Metrics saved successfully
+2026-05-03 00:02:08,231 - src.save_model - INFO - Saving model to models/churn_model.pkl
+2026-05-03 00:02:08,287 - src.save_model - INFO - Model saved successfully
+2026-05-03 00:02:08,294 - src.predict - INFO - Running full prediction pipeline
+2026-05-03 00:02:08,303 - src.predict - INFO - Generating prediction probabilities
+2026-05-03 00:02:09,771 - src.predict - INFO - Prediction pipeline completed
+2026-05-03 00:02:09,772 - src.segment - INFO - Running full segmentation pipeline
+2026-05-03 00:02:09,772 - src.segment - INFO - Starting customer segmentation
+2026-05-03 00:02:09,794 - src.segment - INFO - Customer segmentation completed
+2026-05-03 00:02:09,795 - src.segment - INFO - Assigning retention actions
+2026-05-03 00:02:09,817 - src.segment - INFO - Retention actions assigned
+2026-05-03 00:02:09,819 - src.segment - INFO - Segmentation pipeline completed
+2026-05-03 00:02:10,542 - __main__ - INFO - ✅ Pipeline completed successfully
+2026-05-03 00:02:10,544 - __main__ - INFO - 📊 Metrics: {'accuracy': 0.6672, 'precision': 0.5390105433901055, 'recall': 0.8724074560252034, 'f1_score': 0.6663324644074594, 'roc_auc': 0.7848069551838454}
+2026-05-03 00:02:10,545 - __main__ - INFO - 📁 Predictions saved at: outputs/reports/churn_predictions.csv
+2026-05-03 00:19:45,590 - __main__ - INFO - 🚀 Starting Customer Churn Pipeline
+2026-05-03 00:19:45,592 - src.data_loader - INFO - Loading data from data/raw/churn_raw.csv
+2026-05-03 00:19:45,714 - src.data_loader - INFO - Dataset loaded successfully with shape: (100000, 11)
+2026-05-03 00:19:45,715 - src.preprocess - INFO - Starting preprocessing pipeline
+2026-05-03 00:19:45,719 - src.preprocess - INFO - Cleaning data types
+2026-05-03 00:19:45,723 - src.preprocess - INFO - Handling missing values
+2026-05-03 00:19:45,735 - src.preprocess - INFO - Checking for duplicates
+2026-05-03 00:19:45,749 - src.preprocess - INFO - Preprocessing completed successfully
+2026-05-03 00:19:46,040 - __main__ - INFO - Cleaned data saved at: data/processed/churn_clean.csv
+2026-05-03 00:19:46,041 - src.visualization - INFO - Plotting churn distribution
+2026-05-03 00:19:46,396 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-05-03 00:19:46,440 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-05-03 00:19:46,558 - src.feature_engineering - INFO - Starting feature engineering
+2026-05-03 00:19:46,563 - src.feature_engineering - INFO - Creating engagement features
+2026-05-03 00:19:46,565 - src.feature_engineering - INFO - Creating financial features
+2026-05-03 00:19:46,572 - src.feature_engineering - INFO - Creating support features
+2026-05-03 00:19:46,575 - src.feature_engineering - INFO - Creating behavioral flags
+2026-05-03 00:19:46,589 - src.feature_engineering - INFO - Feature engineering completed
+2026-05-03 00:19:47,199 - __main__ - INFO - Feature dataset saved at: data/processed/churn_features.csv
+2026-05-03 00:19:47,199 - src.train - INFO - Starting model training
+2026-05-03 00:19:47,211 - src.preprocess - INFO - Extracting feature column types
+2026-05-03 00:19:47,251 - src.train - INFO - Train shape: (80000, 18), Test shape: (20000, 18)
+2026-05-03 00:19:47,252 - src.train - INFO - Selecting model: random_forest
+2026-05-03 00:19:47,252 - src.pipeline - INFO - Building full ML pipeline
+2026-05-03 00:19:47,252 - src.pipeline - INFO - Building preprocessing transformer
+2026-05-03 00:19:47,252 - src.train - INFO - Fitting model pipeline
+2026-05-03 00:19:57,653 - src.train - INFO - Model training completed
+2026-05-03 00:19:57,658 - src.evaluate - INFO - Starting model evaluation
+2026-05-03 00:19:58,255 - src.evaluate - INFO - Computing evaluation metrics
+2026-05-03 00:19:58,284 - src.evaluate - INFO - Generating confusion matrix
+2026-05-03 00:19:58,446 - src.evaluate - INFO - Confusion matrix saved at outputs\plots\confusion_matrix.png
+2026-05-03 00:19:58,446 - src.evaluate - INFO - Generating ROC curve
+2026-05-03 00:19:58,610 - src.evaluate - INFO - ROC curve saved at outputs\plots\roc_curve.png
+2026-05-03 00:19:58,610 - src.evaluate - INFO - Evaluation completed
+2026-05-03 00:19:58,610 - src.save_model - INFO - Saving metrics to models/metrics.json
+2026-05-03 00:19:58,612 - src.save_model - INFO - Metrics saved successfully
+2026-05-03 00:19:58,612 - src.pipeline - INFO - Extracting feature names from pipeline
+2026-05-03 00:19:58,612 - src.evaluate - INFO - Generating feature importance plot
+2026-05-03 00:19:58,885 - src.evaluate - INFO - Feature importance saved at outputs/plots/feature_importance.png
+2026-05-03 00:19:58,885 - src.save_model - INFO - Saving model to models/churn_model.pkl
+2026-05-03 00:19:58,953 - src.save_model - INFO - Model saved successfully
+2026-05-03 00:19:58,963 - src.predict - INFO - Running full prediction pipeline
+2026-05-03 00:19:58,977 - src.predict - INFO - Generating prediction probabilities
+2026-05-03 00:20:00,649 - src.predict - INFO - Prediction pipeline completed
+2026-05-03 00:20:00,650 - src.segment - INFO - Running full segmentation pipeline
+2026-05-03 00:20:00,650 - src.segment - INFO - Starting customer segmentation
+2026-05-03 00:20:00,681 - src.segment - INFO - Customer segmentation completed
+2026-05-03 00:20:00,681 - src.segment - INFO - Assigning retention actions
+2026-05-03 00:20:00,706 - src.segment - INFO - Retention actions assigned
+2026-05-03 00:20:00,710 - src.segment - INFO - Segmentation pipeline completed
+2026-05-03 00:20:01,823 - src.segment - INFO - Generating business summary
+2026-05-03 00:20:01,840 - src.segment - INFO - Business summary generated
+2026-05-03 00:20:01,842 - __main__ - INFO - ✅ Pipeline completed successfully
+2026-05-03 00:20:01,844 - __main__ - INFO - 📊 Metrics: {'accuracy': 0.6673, 'precision': 0.5392188771358828, 'recall': 0.8699133630874245, 'f1_score': 0.6657625075346595, 'roc_auc': 0.7848433979168178}
+2026-05-03 00:20:01,844 - __main__ - INFO - 📁 Predictions saved at: outputs/reports/churn_predictions.csv

@@ -1,0 +1,43 @@
+# ===============================
+# CUSTOMER CHURN PROJECT CONFIG
+# ===============================
+
+project:
+  name: "Customer Churn Prediction System"
+  version: "1.0.0"
+  random_state: 42
+
+paths:
+  raw_data: "data/raw/churn_raw.csv"
+  processed_data: "data/processed/churn_clean.csv"
+  features_data: "data/processed/churn_features.csv"
+  model_path: "models/churn_model.pkl"
+  metrics_path: "models/metrics.json"
+  predictions_output: "outputs/reports/churn_predictions.csv"
+
+model:
+  type: "random_forest"   # options: logistic_regression, random_forest
+  logistic_regression:
+    max_iter: 500
+    class_weight: "balanced"
+  random_forest:
+    n_estimators: 200
+    max_depth: 10
+    class_weight: "balanced"
+
+evaluation:
+  test_size: 0.2
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1
+    - roc_auc
+
+segmentation:
+  high_risk_threshold: 0.7
+  medium_risk_threshold: 0.4
+
+logging:
+  log_level: "INFO"
+  log_file: "outputs/churn_pipeline.log"
